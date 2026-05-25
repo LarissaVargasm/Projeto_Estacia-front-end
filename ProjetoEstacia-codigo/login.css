@@ -1,12 +1,11 @@
 .sistema-de {
   display: flex;
-  height: 917px;
+  min-height: 100vh; /* Ocupa a altura inteira de qualquer tela */
   align-items: center;
   justify-content: center;
-  padding: 0px 15.62px 0px 15.98px;
+  padding: 20px 15px;
   position: relative;
-  background:
-    linear-gradient(
+  background: linear-gradient(
       117deg,
       rgba(21, 93, 252, 1) 0%,
       rgba(20, 71, 230, 1) 50%,
@@ -18,7 +17,6 @@
       rgba(255, 255, 255, 1) 100%
     );
   width: 100%;
-  min-width: 412px;
 }
 
 .sistema-de .container {
@@ -80,7 +78,6 @@
   letter-spacing: 0;
   line-height: 36px;
 }
-
 .sistema-de .paragraph {
   position: absolute;
   top: 280px;
@@ -132,7 +129,6 @@
   height: 20px;
   flex-shrink: 0;
 }
-
 .sistema-de .text-wrapper-2 {
   font-family: "Inter", Helvetica;
   font-weight: 600;
@@ -234,7 +230,6 @@
   border: 1.17px solid;
   border-color: #e2e8f0;
 }
-
 .sistema-de .text-wrapper-5 {
   position: relative;
   width: fit-content;
@@ -252,7 +247,7 @@
   height: 20px;
   align-items: flex-start;
   justify-content: flex-end;
-  padding: 0px -3.81e-6px 0px 0px;
+  padding: 0px 0px 0px 0px;
   position: relative;
   align-self: stretch;
   width: 100%;
@@ -266,13 +261,13 @@
   height: 20px;
   align-items: flex-start;
   position: relative;
+  cursor: pointer;
 }
 
 .sistema-de .text-wrapper-6 {
   position: relative;
   width: fit-content;
   margin-top: -1px;
-  margin-right: -13.2px;
   font-family: "Inter", Helvetica;
   font-weight: 600;
   color: #155dfc;
@@ -290,15 +285,16 @@
   height: 59.95px;
   background-color: #155dfc;
   border-radius: 14px;
+  display: flex;         /* Centraliza o texto Entrar */
+  align-items: center;   /* Centraliza o texto Entrar */
+  justify-content: center; /* Centraliza o texto Entrar */
   box-shadow:
     0px 4px 6px -4px #0000001a,
     0px 10px 15px -3px #0000001a;
 }
 
 .sistema-de .text-wrapper-7 {
-  position: absolute;
-  top: 14px;
-  left: 113px;
+  position: relative;   /* Ajustado para alinhar no centro */
   font-family: "Inter", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -338,7 +334,6 @@
   line-height: 20px;
   white-space: nowrap;
 }
-/* inject original css code above */
 
 .sistema-de .button,
 .sistema-de .button-2 {
@@ -350,7 +345,6 @@
   cursor: pointer;
   gap: 6px;
 }
-
 .sistema-de .heading h1.text-wrapper,
 .sistema-de .paragraph .p,
 .sistema-de .label .text-wrapper-4,
